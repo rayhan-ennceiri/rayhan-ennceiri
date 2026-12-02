@@ -12,12 +12,11 @@ Power BI (Power Query, DAX) · Excel · Python · SQL
 ### 📂 Mes projets
 
 | Projet | En bref | Outils |
-|---|---|---|
 | Étude de cas : le coût de l'informatique des communes | Une commune a-t-elle intérêt à partager son informatique ? Analyse menée pendant mon stage | Excel, Power BI |
 
 ### 💼 Expériences
 - **Stage Data Analyst & IA**, opérateur public de services numériques, été 2026
-- **Stage Data Analyst, Events Games, printemps 2026
+- **Stage Data Analyst & IA**, Events Games, printemps 2026
 
 ### 📫 Me contacter
 [LinkedIn](https://www.linkedin.com/in/rayhan-ennceiri-20a41b38a/)
