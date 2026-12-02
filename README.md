@@ -11,8 +11,7 @@ Power BI (Power Query, DAX) · Excel · Python · SQL
 
 ### 📂 Mes projets
 
-| Projet | En bref | Outils |
-| Étude de cas : le coût de l'informatique des communes | Une commune a-t-elle intérêt à partager son informatique ? Analyse menée pendant mon stage | Excel, Power BI |
+| Étude de cas : le coût de l'informatique des communes | Une commune a-t-elle intérêt à partager son informatique ? Analyse menée pendant mon stage 
 
 ### 💼 Expériences
 - **Stage Data Analyst & IA**, opérateur public de services numériques, été 2026
