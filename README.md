@@ -3,14 +3,13 @@
 Étudiant en 2e année de **Licence Data Marketing & IA** à Efrei Paris Panthéon-Assas.
 J'aime partir d'une question concrète et y répondre avec des données.
 
-🎯 **Je recherche une alternance Data Analyst / Business Analyst à partir de septembre 2027**
-(rythme : 2 semaines école / 2 semaines entreprise, puis temps plein dès avril 2028).
+🎯 **Je recherche une alternance Data Analyst à partir de septembre 2027**
+(rythme :1 semaine école / 2 semaines entreprise).
 
 ### 🛠️ Mes outils
 Power BI (Power Query, DAX) · Excel · Python · SQL
 
 ### 📂 Mes projets
-
 Étude de cas : le coût de l'informatique des communes:  Une commune a-t-elle intérêt à partager son informatique ? Analyse menée pendant mon stage 
 
 ### 💼 Expériences
@@ -19,3 +18,6 @@ Power BI (Power Query, DAX) · Excel · Python · SQL
 
 ### 📫 Me contacter
 [LinkedIn](https://www.linkedin.com/in/rayhan-ennceiri-20a41b38a/)
+
+Voir l'étude de cas complète (PDF)
+   
